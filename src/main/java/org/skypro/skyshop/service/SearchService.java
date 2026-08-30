@@ -4,6 +4,7 @@ import org.skypro.skyshop.model.search.SearchResult;
 import org.springframework.stereotype.Service;
 
 import java.util.Collection;
+import java.util.stream.Collectors;
 
 @Service
 public class SearchService {
@@ -21,6 +22,6 @@ public class SearchService {
                                 .toLowerCase()
                                 .contains(pattern.toLowerCase()))
                 .map(SearchResult::fromSearchable)
-                .toList();
+                .collect(Collectors.toList());
     }
 }
