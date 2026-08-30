@@ -1,5 +1,6 @@
 package org.skypro.skyshop.model.product;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
 import org.skypro.skyshop.model.search.Searchable;
 
 import java.util.Objects;
@@ -28,11 +29,13 @@ public abstract class Product implements Searchable {
     }
 
     @Override
+    @JsonIgnore
     public String getSearchTerm() {
         return name;
     }
 
     @Override
+    @JsonIgnore
     public String getTypeContent() {
         return "PRODUCT";
     }
