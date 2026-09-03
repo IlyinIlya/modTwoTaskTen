@@ -1,4 +1,4 @@
-package org.skypro.skyshop.model.description;
+package org.skypro.skyshop.model.article;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
 import org.skypro.skyshop.model.search.Searchable;
@@ -36,7 +36,7 @@ public class Article implements Searchable {
 
     @Override
     @JsonIgnore
-    public String getTypeContent() {
+    public String getContentType() {
         return "ARTICLE";
     }
 

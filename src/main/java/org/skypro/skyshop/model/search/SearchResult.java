@@ -16,7 +16,7 @@ public class SearchResult {
         return new SearchResult(
                 searchable.getId().toString(),
                 searchable.getName(),
-                searchable.getTypeContent()
+                searchable.getContentType()
         );
     }
 

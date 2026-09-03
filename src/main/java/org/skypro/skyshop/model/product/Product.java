@@ -36,7 +36,7 @@ public abstract class Product implements Searchable {
 
     @Override
     @JsonIgnore
-    public String getTypeContent() {
+    public String getContentType() {
         return "PRODUCT";
     }
 

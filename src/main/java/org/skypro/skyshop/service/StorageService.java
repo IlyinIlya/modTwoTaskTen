@@ -1,6 +1,6 @@
 package org.skypro.skyshop.service;
 
-import org.skypro.skyshop.model.description.Article;
+import org.skypro.skyshop.model.article.Article;
 import org.skypro.skyshop.model.product.DiscountedProduct;
 import org.skypro.skyshop.model.product.FixPriceProduct;
 import org.skypro.skyshop.model.product.Product;

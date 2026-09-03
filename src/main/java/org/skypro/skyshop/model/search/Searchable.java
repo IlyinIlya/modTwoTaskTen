@@ -8,11 +8,11 @@ public interface Searchable {
 
     String getSearchTerm();
 
-    String getTypeContent();
+    String getContentType();
 
     String getName();
 
     default String getStringRepresentation() {
-        return getName() + " - " + getTypeContent();
+        return getName() + " - " + getContentType();
     }
 }
